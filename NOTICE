@@ -1,0 +1,21 @@
+prompt-optimizer-research
+Copyright (C) 2026 Swcmb
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This repository is an independent research record. It is not affiliated with,
+endorsed by, or sponsored by Product A, Product B, Product C, or their respective owners.
+
+Third-party material
+--------------------
+The files under `evidence/` quote short excerpts of client bundles, prompt
+templates, log lines, and protocol identifiers for the purpose of documenting
+interoperability and implementation mechanisms. Those excerpts remain the
+property of their respective owners. Their inclusion here does not grant any
+license to the underlying products, and the GPL-3.0-or-later license of this
+repository applies only to original material authored for this project.
+
+Product names, trademarks, and service marks belong to their respective owners.
+
+No credentials, tokens, cookies, account identifiers, or personal data are
+included in this repository. Paths are reported as observed on the analysis
+machine and carry no account information.

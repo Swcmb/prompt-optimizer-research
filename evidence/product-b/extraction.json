@@ -1,0 +1,52 @@
+{
+  "tool": "Product B",
+  "version": "snapshot-B",
+  "artifact": "D:\\ProgramFiles\\Product B\\resources\\app.asar",
+  "artifact_sha256": "42e3c7cf05a21e1ab491911fa386583956dab3ddf358ba7004d75dd559eba27f",
+  "extracted_at": "2026-12-01",
+  "items": [
+    {
+      "name": "system_prompt_full",
+      "var": "Ur",
+      "offset": 17222224,
+      "length": 2986,
+      "file": "prompt-full.txt",
+      "level": "L2"
+    },
+    {
+      "name": "user_template_lite",
+      "var": "Wr",
+      "offset": 17225216,
+      "length": 3010,
+      "file": "prompt-lite.txt",
+      "level": "L2"
+    }
+  ],
+  "call_chain": {
+    "ipc_channel": "llm:enhancePrompt",
+    "handler": "handleEnhancePrompt",
+    "client": "CliPulseClient.runAgent",
+    "http": "POST {sidecarEndpoint}/api/v1/llm/completions",
+    "body_fields": [
+      "systemPrompt",
+      "userPrompt",
+      "temperature",
+      "maxTokens",
+      "maxTurns",
+      "agentName",
+      "model"
+    ],
+    "agentName": "enhance-prompt",
+    "model": "lite",
+    "post_process": "stripWrappingQuotes"
+  },
+  "i18n_keys": [
+    "chatInput.enhance.tooltip",
+    "chatInput.enhance.enhancing",
+    "chatInput.enhance.revert",
+    "chatInput.enhance.failed",
+    "input.enhance.title",
+    "input.enhance.enhancing",
+    "input.enhance.revert"
+  ]
+}

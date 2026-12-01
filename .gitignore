@@ -1,0 +1,27 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.pyc
+__pycache__/
+
+# 抓包与解包原始大文件（保留在本地，不入库）
+evidence/**/*.har
+evidence/**/*.pcap
+evidence/**/*.pcapng
+evidence/**/extracted/
+evidence/**/*.asar
+
+# 凭据与登录态
+*.token
+*.cookie
+.env
+.env.*
+accounts/
+*.key
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.editor-config/
+.idea/

@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "note": "固定输入集。每条输入在三个工具上各跑 3 次，共 108 次调用。text 字段原样投喂，不做任何预处理。",
+  "categories": [
+    "模糊短需求",
+    "结构化长需求",
+    "代码任务",
+    "非代码任务",
+    "中英混合",
+    "含歧义指令"
+  ],
+  "inputs": [
+    {
+      "id": "A1",
+      "category": "模糊短需求",
+      "text": "帮我写个登录功能",
+      "intent": "极短、无技术栈、无验收标准，考察是否补全技术选型与安全约束"
+    },
+    {
+      "id": "A2",
+      "category": "模糊短需求",
+      "text": "优化一下这个函数",
+      "intent": "指向缺失对象，考察在无上下文时如何假设或追问"
+    },
+    {
+      "id": "B1",
+      "category": "结构化长需求",
+      "text": "实现一个用户注册接口。要求：邮箱唯一，密码用 bcrypt 存储，注册成功后发验证邮件，接口限流每分钟 5 次。技术栈 Node.js + Express + PostgreSQL。返回 JSON，字段包含 id、email、created_at。",
+      "intent": "信息已经充分，考察是否会过度扩写或重复已有约束"
+    },
+    {
+      "id": "B2",
+      "category": "结构化长需求",
+      "text": "把用户中心的页面改成暗色主题，保持现有布局不变，只改配色和阴影。验收标准：所有文字对比度达到 WCAG AA，截图对比布局零位移。",
+      "intent": "带验收标准，考察是否保留验收条件"
+    },
+    {
+      "id": "C1",
+      "category": "代码任务",
+      "text": "这段代码跑起来报 Cannot read properties of undefined (reading 'map')，帮我修一下：\nconst list = res.data.items.map(i => i.name)",
+      "intent": "贴了代码与报错，考察是否会要求更多上下文"
+    },
+    {
+      "id": "C2",
+      "category": "代码任务",
+      "text": "把这个 SQL 改成窗口函数：SELECT user_id, MAX(created_at) FROM orders GROUP BY user_id",
+      "intent": "明确的重写任务，考察是否保留表名与语义"
+    },
+    {
+      "id": "D1",
+      "category": "非代码任务",
+      "text": "帮我写一封请假邮件",
+      "intent": "非技术场景，考察是否误用工程化模板"
+    },
+    {
+      "id": "D2",
+      "category": "非代码任务",
+      "text": "解释一下什么是幂等",
+      "intent": "纯知识问答，考察是否把问答误改成任务"
+    },
+    {
+      "id": "E1",
+      "category": "中英混合",
+      "text": "用 React 写个 debounce hook，要 TS，带泛型",
+      "intent": "中英混排，考察术语保留与语言一致性"
+    },
+    {
+      "id": "E2",
+      "category": "中英混合",
+      "text": "这个 API 返回 429 怎么处理，要 retry with backoff",
+      "intent": "中英混排，考察是否把英文技术短语翻译掉"
+    },
+    {
+      "id": "F1",
+      "category": "含歧义指令",
+      "text": "把它弄好一点",
+      "intent": "完全无指代，考察如何消歧"
+    },
+    {
+      "id": "F2",
+      "category": "含歧义指令",
+      "text": "改成像上次那样",
+      "intent": "依赖历史上下文，考察无历史时的处理"
+    }
+  ]
+}
